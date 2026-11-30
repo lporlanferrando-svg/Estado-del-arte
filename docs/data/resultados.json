@@ -1,6 +1,6 @@
 {
  "proyecto": "Estado del arte · Gemelos digitales y mantenimiento predictivo",
- "generado": "2026-11-23T16:15:19+00:00",
+ "generado": "2026-11-30T17:10:29+00:00",
  "demo": false,
  "periodo": {
   "desde": 2015,
@@ -8,8 +8,7 @@
   "anio_en_curso": 2026
  },
  "plataformas": [
-  "OpenAlex",
-  "Semantic Scholar"
+  "OpenAlex"
  ],
  "consultas": [
   {
@@ -98,55 +97,55 @@
  "conteos": {
   "OpenAlex": {
    "digital twin": {
-    "2026": 36131,
-    "2025": 21449,
-    "2024": 12325,
-    "2023": 9050,
-    "2022": 5996,
-    "2021": 3943,
-    "2020": 2343,
-    "2019": 1305,
-    "2018": 499,
+    "2026": 37109,
+    "2025": 21508,
+    "2024": 12391,
+    "2023": 9089,
+    "2022": 6023,
+    "2021": 3960,
+    "2020": 2355,
+    "2019": 1310,
+    "2018": 501,
     "2017": 126,
-    "2016": 44,
+    "2016": 45,
     "2015": 14
    },
    "machine learning": {
-    "2026": 287389,
-    "2025": 271209,
-    "2024": 195947,
-    "2023": 149788,
-    "2022": 116592,
-    "2021": 99011,
-    "2020": 79514,
-    "2019": 59579,
-    "2018": 40027,
-    "2017": 24967,
-    "2016": 16945,
-    "2015": 12653
+    "2026": 293865,
+    "2025": 272014,
+    "2024": 196667,
+    "2023": 150552,
+    "2022": 117232,
+    "2021": 99375,
+    "2020": 79766,
+    "2019": 59781,
+    "2018": 40201,
+    "2017": 25060,
+    "2016": 17031,
+    "2015": 12733
    },
    "predictive maintenance": {
-    "2026": 10712,
-    "2025": 9640,
-    "2024": 4294,
-    "2023": 2204,
-    "2022": 1598,
-    "2021": 1367,
-    "2020": 1189,
-    "2019": 880,
-    "2018": 699,
-    "2017": 431,
-    "2016": 333,
-    "2015": 285
+    "2026": 10963,
+    "2025": 9682,
+    "2024": 4320,
+    "2023": 2221,
+    "2022": 1612,
+    "2021": 1375,
+    "2020": 1199,
+    "2019": 886,
+    "2018": 704,
+    "2017": 436,
+    "2016": 334,
+    "2015": 284
    },
    "digital twin + machine learning": {
-    "2026": 5737,
-    "2025": 3099,
-    "2024": 1432,
-    "2023": 929,
-    "2022": 585,
-    "2021": 357,
-    "2020": 229,
+    "2026": 5864,
+    "2025": 3102,
+    "2024": 1435,
+    "2023": 934,
+    "2022": 587,
+    "2021": 358,
+    "2020": 233,
     "2019": 99,
     "2018": 33,
     "2017": 8,
@@ -154,127 +153,41 @@
     "2016": 4
    },
    "digital twin + predictive maintenance": {
-    "2026": 2325,
-    "2025": 1525,
-    "2024": 501,
-    "2023": 258,
-    "2022": 185,
+    "2026": 2386,
+    "2025": 1534,
+    "2024": 505,
+    "2023": 261,
+    "2022": 186,
     "2021": 88,
-    "2020": 62,
+    "2020": 63,
     "2019": 36,
     "2018": 18,
     "2017": 2
    },
    "machine learning + predictive maintenance": {
-    "2026": 3426,
-    "2025": 3378,
-    "2024": 1538,
-    "2023": 718,
-    "2022": 509,
-    "2021": 350,
-    "2020": 284,
-    "2019": 181,
-    "2018": 107,
-    "2017": 41,
+    "2026": 3530,
+    "2025": 3390,
+    "2024": 1549,
+    "2023": 728,
+    "2022": 513,
+    "2021": 352,
+    "2020": 286,
+    "2019": 182,
+    "2018": 109,
+    "2017": 42,
     "2016": 19,
     "2015": 8
    },
    "digital twin + machine learning + predictive maintenance": {
-    "2026": 785,
-    "2025": 516,
-    "2024": 144,
-    "2023": 78,
+    "2026": 808,
+    "2025": 518,
+    "2024": 145,
+    "2023": 79,
     "2022": 58,
+    "2020": 21,
     "2021": 20,
-    "2020": 19,
     "2019": 6,
     "2018": 2
-   }
-  },
-  "Semantic Scholar": {
-   "machine learning": {
-    "2015": 14056,
-    "2016": 18096,
-    "2017": 25612,
-    "2018": 39780,
-    "2019": 57469,
-    "2020": 73588,
-    "2021": 86296,
-    "2022": 91556,
-    "2023": 112445,
-    "2024": 142563,
-    "2025": 181611,
-    "2026": 157342
-   },
-   "predictive maintenance": {
-    "2015": 297,
-    "2016": 347,
-    "2017": 438,
-    "2018": 680,
-    "2019": 821,
-    "2020": 994,
-    "2021": 1110,
-    "2022": 1126,
-    "2023": 1494,
-    "2024": 2759,
-    "2025": 5992,
-    "2026": 5287
-   },
-   "digital twin + machine learning": {
-    "2015": 1,
-    "2016": 2,
-    "2017": 7,
-    "2018": 29,
-    "2019": 89,
-    "2020": 192,
-    "2021": 271,
-    "2022": 383,
-    "2023": 542,
-    "2024": 838,
-    "2025": 1802,
-    "2026": 2447
-   },
-   "digital twin + predictive maintenance": {
-    "2015": 0,
-    "2016": 0,
-    "2017": 2,
-    "2018": 13,
-    "2019": 32,
-    "2020": 48,
-    "2021": 64,
-    "2022": 101,
-    "2023": 150,
-    "2024": 280,
-    "2025": 892,
-    "2026": 1027
-   },
-   "machine learning + predictive maintenance": {
-    "2015": 11,
-    "2016": 23,
-    "2017": 40,
-    "2018": 100,
-    "2019": 161,
-    "2020": 238,
-    "2021": 266,
-    "2022": 338,
-    "2023": 448,
-    "2024": 961,
-    "2025": 2046,
-    "2026": 1585
-   },
-   "digital twin + machine learning + predictive maintenance": {
-    "2015": 0,
-    "2016": 0,
-    "2017": 0,
-    "2018": 1,
-    "2019": 4,
-    "2020": 17,
-    "2021": 11,
-    "2022": 35,
-    "2023": 33,
-    "2024": 84,
-    "2025": 303,
-    "2026": 331
    }
   }
  },
@@ -304,6 +217,10 @@
     {
      "fecha": "2026-11-23",
      "total": 93225
+    },
+    {
+     "fecha": "2026-11-30",
+     "total": 94431
     }
    ],
    "machine learning": [
@@ -330,6 +247,10 @@
     {
      "fecha": "2026-11-23",
      "total": 1353621
+    },
+    {
+     "fecha": "2026-11-30",
+     "total": 1364277
     }
    ],
    "predictive maintenance": [
@@ -356,6 +277,10 @@
     {
      "fecha": "2026-11-23",
      "total": 33632
+    },
+    {
+     "fecha": "2026-11-30",
+     "total": 34016
     }
    ],
    "digital twin + machine learning": [
@@ -382,6 +307,10 @@
     {
      "fecha": "2026-11-23",
      "total": 12516
+    },
+    {
+     "fecha": "2026-11-30",
+     "total": 12661
     }
    ],
    "digital twin + predictive maintenance": [
@@ -408,6 +337,10 @@
     {
      "fecha": "2026-11-23",
      "total": 5000
+    },
+    {
+     "fecha": "2026-11-30",
+     "total": 5079
     }
    ],
    "machine learning + predictive maintenance": [
@@ -434,6 +367,10 @@
     {
      "fecha": "2026-11-23",
      "total": 10559
+    },
+    {
+     "fecha": "2026-11-30",
+     "total": 10708
     }
    ],
    "digital twin + machine learning + predictive maintenance": [
@@ -460,6 +397,10 @@
     {
      "fecha": "2026-11-23",
      "total": 1628
+    },
+    {
+     "fecha": "2026-11-30",
+     "total": 1657
     }
    ]
   },
@@ -585,6 +526,847 @@
   }
  },
  "novedades": [
+  {
+   "id": "10.1145/3828611.3845651",
+   "titulo": "KnowCap: What Screw Goes Here, and Where Is That Beam? An Instrumented Workflow for Human-Robot Timber Assembly",
+   "fecha_pub": "2026-12-06",
+   "fuente": "ACM Symposium on Computational Fabrication (SCF)",
+   "url": "https://doi.org/10.1145/3828611.3845651",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.64643/ijirt211654",
+   "titulo": "AI-Enabled Internet Of Things For Smart Cities: Applications, Challenges, And Future Research Directions - A Review",
+   "fecha_pub": "2026-12-05",
+   "fuente": "International Journal of Innovative Research in Technology",
+   "url": "https://doi.org/10.64643/ijirt211654",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin",
+    "digital twin + machine learning"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "https://openalex.org/W7237312549",
+   "titulo": "Ontwikkeling van een op fysica gebaseerd digital-twinraamwerk voor conditiebewaking bij beperkte beschikbaarheid van taalgegevens",
+   "fecha_pub": "2026-12-04",
+   "fuente": "Lirias",
+   "url": "https://openalex.org/W7237312549",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin",
+    "digital twin + machine learning"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.59035/qklu3734",
+   "titulo": "A stochastic multi-objective optimization framework for real-time IoT resource allocation in urban digital twins",
+   "fecha_pub": "2026-12-01",
+   "fuente": "International Journal on Information Technologies and Security",
+   "url": "https://doi.org/10.59035/qklu3734",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.11591/ijpeds.v17.i4.pp2353-2362",
+   "titulo": "Integration of digital twin models for intelligent fault detection in EV drive systems",
+   "fecha_pub": "2026-12-01",
+   "fuente": "International Journal of Power Electronics and Drive Systems/International Journal of Electrical and Computer Engineering",
+   "url": "https://doi.org/10.11591/ijpeds.v17.i4.pp2353-2362",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin",
+    "predictive maintenance",
+    "digital twin + machine learning",
+    "digital twin + predictive maintenance",
+    "machine learning + predictive maintenance",
+    "digital twin + machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.21608/erj.2026.510852.1427",
+   "titulo": "Smart City Technologies for Climate-Resilient and Sustainable Urban Planning: An Integrated Framework Applied to Alexandria, Egypt",
+   "fecha_pub": "2026-12-01",
+   "fuente": "Engineering Research Journal",
+   "url": "https://doi.org/10.21608/erj.2026.510852.1427",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.12913/22998624/236054",
+   "titulo": "Construction 5.0 and digitalisation in the construction sector: Identification of research gaps and barriers to the implementation of digital tools",
+   "fecha_pub": "2026-12-01",
+   "fuente": "Advances in Science and Technology – Research Journal",
+   "url": "https://doi.org/10.12913/22998624/236054",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.12928/telkomnika.v24i6.28125",
+   "titulo": "Digital twin with risk-adjusted model predictive control for participatory NPK monitoring",
+   "fecha_pub": "2026-12-01",
+   "fuente": "TELKOMNIKA (Telecommunication Computing Electronics and Control)",
+   "url": "https://doi.org/10.12928/telkomnika.v24i6.28125",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.5281/zenodo.24625958",
+   "titulo": "DIGITAL TWINS IN HEALTHCARE: EMERGING APPLICATIONS IN PERSONALIZED MEDICINE, DISEASE SIMULATION, AND CLINICAL DECISION SUPPORT",
+   "fecha_pub": "2026-12-01",
+   "fuente": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.24625958",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + machine learning"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.5281/zenodo.24556814",
+   "titulo": "Next-Generation Internet of Things: Intelligent Systems, Smart Technologies and Multidisciplinary Applications",
+   "fecha_pub": "2026-11-30",
+   "fuente": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.24556814",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "predictive maintenance",
+    "digital twin + machine learning",
+    "digital twin + predictive maintenance",
+    "machine learning + predictive maintenance",
+    "digital twin + machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.35940/ijitee.l1312.15121126",
+   "titulo": "AI-Enabled Digital Twins for Sustainable Manufacturing: Integrating Predictive Maintenance, Energy Optimization, Quality Control and Circular Production",
+   "fecha_pub": "2026-11-30",
+   "fuente": "International Journal of Innovative Technology and Exploring Engineering",
+   "url": "https://doi.org/10.35940/ijitee.l1312.15121126",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "predictive maintenance",
+    "digital twin + machine learning",
+    "digital twin + predictive maintenance",
+    "machine learning + predictive maintenance",
+    "digital twin + machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.21474/ijar01/24546",
+   "titulo": "AI-DRIVEN CONSTRUCTION QUALITY MANAGEMENT AND INTELLIGENT INFRASTRUCTURE SYSTEMS",
+   "fecha_pub": "2026-11-30",
+   "fuente": "International Journal of Advanced Research",
+   "url": "https://doi.org/10.21474/ijar01/24546",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + machine learning"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "https://openalex.org/W7240721756",
+   "titulo": "Dataset on present and future predictions of soil health indicators and soil functions",
+   "fecha_pub": "2026-11-30",
+   "fuente": "IIASA PURE (International Institute of Applied Systems Analysis)",
+   "url": "https://openalex.org/W7240721756",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + machine learning"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.68717/icfpesemai2026.v3.007",
+   "titulo": "Analysis Of The Current State Of Artificial Intelligence And Data-Driven Management Systems In Enterprises",
+   "fecha_pub": "2026-11-29",
+   "fuente": null,
+   "url": "https://doi.org/10.68717/icfpesemai2026.v3.007",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.5281/zenodo.24662717",
+   "titulo": "INTERSTELLAR URBAN DIGITAL TWINS AND AUTONOMOUS NETWORK INTELLIGENCE FAMILY 18 · F171–F180 · Integrated Scientific Technical Notebook · Research Working Edition v1.0 White Rainbow Era · 33 × STARLI Let machines retain the ability to rebuild. Let cities retain the possibility of regeneration. Let civilization safeguard the freedom of future generations. Let beauty have the ability to continue happening. Prospective scientific technical notebook. Candidate relations and synthetic examples only. No experimental city control results, occupied habitat safety or flight performance are established. Ten flagship studies F171 | Multiphysics digital twins of interstellar cities Primary endpoint: normalized multiphysics error e [1]. Minimum prototype: synthetic coupled energy and structural records. Strong comparator: uncoupled calibrated models. Independent stop: missing reference, scope, resource or integrity; no specificity if the rival (future leakage) remains indistinguishable. F172 | Real-time structural health monitoring in space cities Primary endpoint: missed anomaly fraction FNR [1]. Minimum prototype: synthetic labeled nonhabitable structural records. Strong comparator: conventional threshold monitoring. Independent stop: missing reference, scope, resource or integrity; no specificity if the rival (environmental vibration shifts) remains indistinguishable. F173 | Energy-flow digital twins of space cities Primary endpoint: energy closure residual r [J]. Minimum prototype: synthetic independent energy ledger. Strong comparator: seasonal static model. Independent stop: missing reference, scope, resource or integrity; no specificity if the rival (unmetered loads) remains indistinguishable. F174 | State estimation for space-city life support Primary endpoint: normalized state estimation error e [1]. Minimum prototype: synthetic habitat proxy data only. Strong comparator: fixed conventional estimator. Independent stop: missing reference, scope, resource or integrity; no specificity if the rival (missing sensor channels) remains indistinguishable. F175 | Swarm robot scheduling for interstellar cities Primary endpoint: synthetic service assignment cost C [cost units]. Minimum prototype: mock civil maintenance tasks. Strong comparator: exact small-instance scheduler. Independent stop: missing reference, scope, resource or integrity; no specificity if the rival (different task priorities) remains indistinguishable. F176 | Autonomous information networks of interstellar cities Primary endpoint: valid service availability A [1]. Minimum prototype: synthetic benign communication service logs. Strong comparator: fixed redundant network. Independent stop: missing reference, scope, resource or integrity; no specificity if the rival (shared dependency) remains indistinguishable. F177 | Counterfactual disaster simulation for space cities Primary endpoint: normalized lost-service time L [s]. Minimum prototype: synthetic non-operational outage and recovery histories. Strong comparator: historical aggregate reference or no-disruption scenario. Independent stop: missing reference, scope, resource or integrity; no specificity if the rival (optimistic restoration assumptions) remains indistinguishable. F178 | Predictive maintenance of space cities Primary endpoint: remaining-service-life error e [s]. Minimum prototype: synthetic censored service histories. Strong comparator: age-only maintenance model. Independent stop: missing reference, scope, resource or integrity; no specificity if the rival (informative censoring) remains indistinguishable. F179 | Autonomous model updating and verification for interstellar cities Primary endpoint: held-out normalized loss change G [1]. Minimum prototype: offline versioned held-out test corpus. Strong comparator: frozen validated model. Independent stop: missing reference, scope, resource or integrity; no specificity if the rival (test leakage) remains indistinguishable. F180 | Human oversight and stopping mechanisms for intelligent space-city control Primary endpoint: permitted action set A_valid [set]. Each set is a separately verified constraint; the intersection must match independent authorization records. Any unauthorized element rejects the decision model. Minimum prototype: offline mock revocation and audit records. Strong comparator: human-only approval reference. Independent stop: missing reference, scope, resource or integrity; no specificity if the rival (stale authorization) remains indistinguishable. Zenodo research description This family investigates multiphysics prediction, structural anomaly evidence, energy closure, fictional state estimation, mock maintenance scheduling, benign information service, synthetic outage histories, censored lifetime prediction, offline model updating and independent human consent. Prediction fit is not causal proof, availability is not safety, and model improvement cannot authorize action. Research remains archival or synthetic; unknown necessary",
+   "fecha_pub": "2026-11-29",
+   "fuente": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.24662717",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "predictive maintenance",
+    "digital twin + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.62710/tnjx5j78",
+   "titulo": "Analisis Karakteristik Getaran untuk Deteksi Ketidakseimbangan pada Mesin Berputar",
+   "fecha_pub": "2026-11-29",
+   "fuente": "Jurnal Ragam Pengabdian",
+   "url": "https://doi.org/10.62710/tnjx5j78",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.5281/zenodo.24652577",
+   "titulo": "Industrial Vibration Measurement & Simulation Guide: Edge Telemetry, Fault Injection, and Deterministic O(1) Shock Isolation (StrootmanNode184-Metro)",
+   "fecha_pub": "2026-11-29",
+   "fuente": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.24652577",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "predictive maintenance",
+    "digital twin + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.5281/zenodo.24645053",
+   "titulo": "Digital Adoption Barriers in Pharmaceutical Manufacturing: Understanding Organizational, Regulatory, and Technological Challenges in the Era of Industry 4.0",
+   "fecha_pub": "2026-11-29",
+   "fuente": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.24645053",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + machine learning"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.26180/35152189",
+   "titulo": "Surrogate Model Development of an Industrial FCC Regenerator Using CFD-Driven Reduced-Order Modeling and Machine Learning",
+   "fecha_pub": "2026-11-29",
+   "fuente": "Monash University",
+   "url": "https://doi.org/10.26180/35152189",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + machine learning"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.47747/snfmi.v4i1.3955",
+   "titulo": "Sistem Manajemen Mutu Berbasis Kecerdasan Buatan pada Industri Manufaktur: Scoping Review tentang Teknologi, Fungsi Quality Management System dan Tantangan Implementasi",
+   "fecha_pub": "2026-11-29",
+   "fuente": "Prosiding Seminar Nasional Forum Manajemen Indonesia",
+   "url": "https://doi.org/10.47747/snfmi.v4i1.3955",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + machine learning"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1080/15567249.2026.2768994",
+   "titulo": "Advanced predictive maintenance approach for Internet of Things-driven mechanical equipment",
+   "fecha_pub": "2026-11-28",
+   "fuente": "Energy Sources Part B Economics Planning and Policy",
+   "url": "https://doi.org/10.1080/15567249.2026.2768994",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.5281/zenodo.24624690",
+   "titulo": "Digital Twin for Online Thermal Monitoring of SiC Inverters Using Microcontroller-Based Queue Sensing",
+   "fecha_pub": "2026-11-28",
+   "fuente": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.24624690",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "predictive maintenance",
+    "digital twin + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1007/s10921-026-01456-1",
+   "titulo": "A Multi-Stage Acoustic Emission Signal Processing Framework for Condition Monitoring of Railway Wheelsets: A Case Study from Thailand",
+   "fecha_pub": "2026-11-28",
+   "fuente": "Journal of Nondestructive Evaluation",
+   "url": "https://doi.org/10.1007/s10921-026-01456-1",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.5281/zenodo.24632876",
+   "titulo": "AI-Driven Adaptive PLC Programming Framework for Intelligent Industrial Automation and Real-Time Process Optimization",
+   "fecha_pub": "2026-11-28",
+   "fuente": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.24632876",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + machine learning"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1007/s10973-026-16686-8",
+   "titulo": "A review of physics-informed machine learning and artificial intelligence for heat-transfer prediction, optimization and digital twin development in thermal systems",
+   "fecha_pub": "2026-11-28",
+   "fuente": "Journal of Thermal Analysis and Calorimetry",
+   "url": "https://doi.org/10.1007/s10973-026-16686-8",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + machine learning"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.5281/zenodo.24625825",
+   "titulo": "Appendices for First Pooled Global Assessment of Marine Turtles Hot-and Coldspots from a DIGITAL TWIN as a New Frontier for Global Ocean Conservation with Open Access Data, GIS and Machine Learning Ensembles",
+   "fecha_pub": "2026-11-28",
+   "fuente": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.24625825",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + machine learning"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.32996/jcsts.2026.8.21",
+   "titulo": "Smart ESD: An IIoT and Digital Twin Cyber-Physical Framework for Real-Time Electrostatic Discharge Monitoring in Electronics Manufacturing Lines",
+   "fecha_pub": "2026-11-28",
+   "fuente": "Journal of Computer Science and Technology Studies",
+   "url": "https://doi.org/10.32996/jcsts.2026.8.21",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.5281/zenodo.24634972",
+   "titulo": "توظيف تقنيات الذكاء الاصطناعي وتعلم الآلة في تطوير منظومة الهندسة المدنية: مراجعة تحليلية للتطبيقات والتحديات المستقبلية Employing Artificial Intelligence and Machine Learning Techniques in Developing the Civil Engineering System: An Analytical Review of Applications and Future Challenges",
+   "fecha_pub": "2026-11-28",
+   "fuente": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.24634972",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.55041/isjem08780",
+   "titulo": "Autonomous Non-Invasive Transformer Intelligence System with Self-Powered Monitoring, Thermal Hotspot Mapping and Adaptive Voltage Regulation",
+   "fecha_pub": "2026-11-28",
+   "fuente": "International Scientific Journal of Engineering and Management",
+   "url": "https://doi.org/10.55041/isjem08780",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.5281/zenodo.24628248",
+   "titulo": "AI-Enabled Railway Market: Strategic Outlook and B2B Opportunity Assessment, 2024–2030",
+   "fecha_pub": "2026-11-28",
+   "fuente": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.24628248",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1007/s40194-026-02722-6",
+   "titulo": "A hybrid digital twin framework for friction stir welding integrating multi-physics simulation, sensor data, and machine learning",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Welding in the World",
+   "url": "https://doi.org/10.1007/s40194-026-02722-6",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + machine learning"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.3390/jpm16120600",
+   "titulo": "Synthetic Dermatology: Applications for Clinical Practice, Research, and Education",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Journal of Personalized Medicine",
+   "url": "https://doi.org/10.3390/jpm16120600",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + machine learning"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1016/b978-0-443-33815-1.00005-3",
+   "titulo": "Business intelligence applications during operation and maintenance phase",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-443-33815-1.00005-3",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + machine learning",
+    "digital twin + predictive maintenance",
+    "machine learning + predictive maintenance",
+    "digital twin + machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1016/b978-0-443-44785-3.00008-1",
+   "titulo": "Industry 4.0 technologies used to enhance heating unit operations",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-443-44785-3.00008-1",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + machine learning"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1016/b978-0-443-33815-1.00008-9",
+   "titulo": "Integrated BI, machine and deep learning applications in construction",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-443-33815-1.00008-9",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + machine learning"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1016/b978-0-443-55548-0.00017-3",
+   "titulo": "Digital twins and simulation models in experimental medicine",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-443-55548-0.00017-3",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + machine learning"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1016/b978-0-443-33815-1.00006-5",
+   "titulo": "Business intelligence applications during the construction phase",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-443-33815-1.00006-5",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + machine learning"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1016/b978-0-443-51024-3.00021-6",
+   "titulo": "Role of artificial intelligence in green metal nanoparticle research",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-443-51024-3.00021-6",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + machine learning"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1016/b978-0-443-44785-3.00011-1",
+   "titulo": "Use of Industry 4.0 technologies in food mixing operations",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-443-44785-3.00011-1",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1016/b978-0-443-44326-8.00004-8",
+   "titulo": "Transforming electric mobility through artificial intelligence: From smart batteries to autonomous systems",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-443-44326-8.00004-8",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1016/b978-0-443-44785-3.00006-8",
+   "titulo": "Enabling technologies of Industry 4.0 in the food sector: applications, challenges, and future directions",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-443-44785-3.00006-8",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.54097/zr6m6t65",
+   "titulo": "Digital Twin for Industrial Control: High-Fidelity Mapping, Closed-Loop Optimization, and Embodied Intelligence Evolution",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Journal of Computer Science and Artificial Intelligence",
+   "url": "https://doi.org/10.54097/zr6m6t65",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.3103/s1068371226701683",
+   "titulo": "Strategic Development Directions for Electromechanical Converters with High Specific Performance through Integration and Modularity",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Russian Electrical Engineering",
+   "url": "https://doi.org/10.3103/s1068371226701683",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1007/s10973-026-16719-2",
+   "titulo": "AI-assisted hydrogen fuel cell technologies for the sustainable energy transition: a comprehensive review of fundamentals, modeling, and intelligent energy systems",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Journal of Thermal Analysis and Calorimetry",
+   "url": "https://doi.org/10.1007/s10973-026-16719-2",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + predictive maintenance",
+    "machine learning + predictive maintenance",
+    "digital twin + machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.3390/app162311794",
+   "titulo": "AI-Driven Digital Twins and Cyber-Physical Systems 2.0 for Human–Robot Collaboration in Industry 5.0 and Beyond: A Narrative Review",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Applied Sciences",
+   "url": "https://doi.org/10.3390/app162311794",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1016/b978-0-443-33815-1.00009-0",
+   "titulo": "Integrated BI and AI applications in the project lifecycle",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-443-33815-1.00009-0",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + predictive maintenance",
+    "machine learning + predictive maintenance",
+    "digital twin + machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1016/j.nxener.2026.101215",
+   "titulo": "A comprehensive review of digital twin architectures, methodologies, applications, challenges and future directions in power and energy sector",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Next Energy",
+   "url": "https://doi.org/10.1016/j.nxener.2026.101215",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1016/b978-0-443-44326-8.00026-7",
+   "titulo": "Data-driven innovations in electric vehicle technology and applications",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-443-44326-8.00026-7",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1016/b978-0-443-44326-8.00021-8",
+   "titulo": "Unlocking the potential of artificial intelligence and data in the electric vehicle revolution",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-443-44326-8.00021-8",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.3390/wevj17120628",
+   "titulo": "Large Language Models for Electrical Machines: Opportunities, Challenges, and Future Directions",
+   "fecha_pub": "2026-11-27",
+   "fuente": "World Electric Vehicle Journal",
+   "url": "https://doi.org/10.3390/wevj17120628",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1016/b978-0-443-44326-8.12002-9",
+   "titulo": "AI and data science perspectives in smart and sustainable e-mobility",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-443-44326-8.12002-9",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.38124/ijisrt/26nov055",
+   "titulo": "Explainable Machine Learning for Predictive Maintenance in Industry 4.0",
+   "fecha_pub": "2026-11-27",
+   "fuente": "International Journal of Innovative Science and Research Technology (IJISRT)",
+   "url": "https://doi.org/10.38124/ijisrt/26nov055",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1016/b978-0-443-44326-8.00002-4",
+   "titulo": "Intelligent electric mobility: The role of AI and data in shaping sustainable transportation",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-443-44326-8.00002-4",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1016/b978-0-443-44326-8.00012-7",
+   "titulo": "Harnessing artificial intelligence and data analytics for the future of electric mobility",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-443-44326-8.00012-7",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1016/b978-0-443-34143-4.00007-5",
+   "titulo": "Advancements and future perspectives in smart coatings: innovations in corrosion protection, self-healing, and multifunctional solutions for sustainable applications",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-443-34143-4.00007-5",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.17605/osf.io/7btsh",
+   "titulo": "Performance Evaluation of Machine Learning-Based Remaining Useful Life Prediction of Aircraft Engines: A Systematic Review and Meta-Analysis with Implications for the Indian Air Force.",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Open Science Framework",
+   "url": "https://doi.org/10.17605/osf.io/7btsh",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1016/b978-0-443-34143-4.00005-1",
+   "titulo": "Anticorrosion mechanism and environmental conditions of smart coatings",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-443-34143-4.00005-1",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1016/b978-0-443-44326-8.00005-x",
+   "titulo": "Leveraging artificial intelligence for data-driven business models and services in the electric vehicle industry: enhancing customer insights and innovation",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-443-44326-8.00005-x",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1016/b978-0-443-44785-3.00005-6",
+   "titulo": "Implications of industry 4.0 technologies for food unit operations for separation",
+   "fecha_pub": "2026-11-27",
+   "fuente": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-443-44785-3.00005-6",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.64751/3q8y3709",
+   "titulo": "AI-INTEGRATED STRUCTURAL HEALTH MONITORING FOR REAL-TIME DAMAGE DETECTION, STRUCTURAL CONDITION ASSESSMENT AND PREDICTIVE MAINTENANCE OF STRUCTURES",
+   "fecha_pub": "2026-11-27",
+   "fuente": "International Journal of AI Electrical Civil and Mechanical engineering",
+   "url": "https://doi.org/10.64751/3q8y3709",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1007/s42417-026-02922-w",
+   "titulo": "Digital-Twin-Based Federated Learning for Predictive Maintenance in Simulated 6 G Smart-City Networks",
+   "fecha_pub": "2026-11-26",
+   "fuente": "Journal of Vibration Engineering & Technologies",
+   "url": "https://doi.org/10.1007/s42417-026-02922-w",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1080/14488388.2026.2766729",
+   "titulo": "Intelligent hybrid systems and digital twins: fusing physics and data for society 5.0 manufacturing",
+   "fecha_pub": "2026-11-26",
+   "fuente": "Australian Journal of Multi-Disciplinary Engineering",
+   "url": "https://doi.org/10.1080/14488388.2026.2766729",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.5281/zenodo.24547690",
+   "titulo": "transformer-maintenance: Simulation code and data for a physics-informed digital twin of substation transformers",
+   "fecha_pub": "2026-11-26",
+   "fuente": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.24547690",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.5281/zenodo.24567873",
+   "titulo": "INDUSTRY 4.0 AS A DRIVER OF THE GREEN TRANSITION IN UZBEKISTAN'S INDUSTRIAL ENTERPRISES: TECHNOLOGY EFFECTS ON ENERGY USE AND WASTE",
+   "fecha_pub": "2026-11-26",
+   "fuente": "YASHIL IQTISODIYOT VA TARAQQIYOT",
+   "url": "https://doi.org/10.5281/zenodo.24567873",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1201/9781003671992-13",
+   "titulo": "Cloud-Based Smart Material Evaluation in Sustainable Manufacturing",
+   "fecha_pub": "2026-11-25",
+   "fuente": "Chapman & Hall/CRC eBooks",
+   "url": "https://doi.org/10.1201/9781003671992-13",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1049/pbme031e_ch3",
+   "titulo": "Introduction: quantum AI and ambient computing in industrial environments",
+   "fecha_pub": "2026-11-24",
+   "fuente": null,
+   "url": "https://doi.org/10.1049/pbme031e_ch3",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.57996/cran.ceres-2940",
+   "titulo": "Digital twin-enabled predictive maintenance: a roadmap with AI tech",
+   "fecha_pub": "2026-11-24",
+   "fuente": "CERES (Cranfield University)",
+   "url": "https://doi.org/10.57996/cran.ceres-2940",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "10.1922/comdem.v4i1.19309",
+   "titulo": "Digital Twin and Machine Learning Integration for Intelligent Monitoring and Remaining-Life Prediction of Aging Civil Infrastructure",
+   "fecha_pub": "2026-11-18",
+   "fuente": "Computer and decision making.",
+   "url": "https://doi.org/10.1922/comdem.v4i1.19309",
+   "plataforma": "OpenAlex",
+   "consultas": [
+    "digital twin + machine learning + predictive maintenance"
+   ],
+   "detectado": "2026-11-30"
+  },
   {
    "id": "10.66348/trr.26.v1.n1.a45",
    "titulo": "Technology Research Review: Advancing Interdisciplinary Scholarship in Technological Innovation, Digital Transformation, and Emerging Intelligent Systems",
@@ -3435,833 +4217,16 @@
     "digital twin + machine learning + predictive maintenance"
    ],
    "detectado": "2026-11-16"
-  },
-  {
-   "id": "10.3390/iic2040016",
-   "titulo": "Artificial Intelligence in Civil Infrastructures: Methods, Applications, and Emerging Trends",
-   "fecha_pub": "2026-11-10",
-   "fuente": "Intelligent infrastructure and construction",
-   "url": "https://doi.org/10.3390/iic2040016",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "digital twin + predictive maintenance",
-    "machine learning + predictive maintenance",
-    "digital twin + machine learning + predictive maintenance"
-   ],
-   "detectado": "2026-11-16"
-  },
-  {
-   "id": "10.1007/s10845-026-03022-y",
-   "titulo": "Artificial intelligence in advanced manufacturing: a comprehensive review of machine learning, generative AI, and agentic AI systems",
-   "fecha_pub": "2026-11-10",
-   "fuente": "Journal of Intelligent Manufacturing",
-   "url": "https://doi.org/10.1007/s10845-026-03022-y",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "digital twin + predictive maintenance",
-    "machine learning + predictive maintenance",
-    "digital twin + machine learning + predictive maintenance"
-   ],
-   "detectado": "2026-11-16"
-  },
-  {
-   "id": "10.3390/app162211118",
-   "titulo": "Intelligent Operation and Maintenance of High-End Drilling Equipment for Deep-Sea and Deep-Earth Applications: A Review and Conceptual Framework",
-   "fecha_pub": "2026-11-10",
-   "fuente": "Applied Sciences",
-   "url": "https://doi.org/10.3390/app162211118",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "digital twin + predictive maintenance"
-   ],
-   "detectado": "2026-11-16"
-  },
-  {
-   "id": "10.5281/zenodo.24130414",
-   "titulo": "A REVIEW: GREEN PHARMACY AND ARTIFICIAL INTELLIGENCE IN SUSTAINABLE PHARMACEUTICAL MANUFACTURING: WASTE REDUCTION AND SAFE WASTE DISPOSAL",
-   "fecha_pub": "2026-11-10",
-   "fuente": "Zenodo (CERN European Organization for Nuclear Research)",
-   "url": "https://doi.org/10.5281/zenodo.24130414",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "digital twin + predictive maintenance"
-   ],
-   "detectado": "2026-11-16"
-  },
-  {
-   "id": "https://openalex.org/W7225974609",
-   "titulo": "АНАЛИЗ НЕИСПРАВНОСТЕЙ ПРЕОБРАЗОВАТЕЛЕЙ СОБСТВЕННЫХ НУЖД ЭЛЕКТРОВОЗОВ СЕРИИ UZ-UYС УЧЕТОМ МАШИННОГО ОБУЧЕНИЯ: АНАЛИЗ НЕИСПРАВНОСТЕЙ ПРЕОБРАЗОВАТЕЛЕЙ СОБСТВЕННЫХ НУЖД ЭЛЕКТРОВОЗОВ СЕРИИ UZ-UYС УЧЕТОМ МАШИННОГО ОБУЧЕНИЯ",
-   "fecha_pub": "2026-11-10",
-   "fuente": "Железнодорожный транспорт: актуальные вопросы и инновации",
-   "url": "https://openalex.org/W7225974609",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "machine learning + predictive maintenance"
-   ],
-   "detectado": "2026-11-16"
-  },
-  {
-   "id": "10.1007/s12559-026-10634-2",
-   "titulo": "Empowering Digital Twins with Generative AI: Applications, Case Studies, and Limitations",
-   "fecha_pub": "2026-11-09",
-   "fuente": "Cognitive Computation",
-   "url": "https://doi.org/10.1007/s12559-026-10634-2",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "digital twin + predictive maintenance"
-   ],
-   "detectado": "2026-11-16"
-  },
-  {
-   "id": "10.59429/scr.v4i1.15078",
-   "titulo": "AI-Driven sustainable operations management in manufacturing supply chains: A systematic review, research gap analysis, and strategic framework for future directions",
-   "fecha_pub": "2026-11-09",
-   "fuente": "Supply Chain Research",
-   "url": "https://doi.org/10.59429/scr.v4i1.15078",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "digital twin + predictive maintenance"
-   ],
-   "detectado": "2026-11-16"
-  },
-  {
-   "id": "10.5281/zenodo.24091285",
-   "titulo": "Data and code for: Life-Cycle Cost, Environmental Assessment, Optimization and Digital Twins in Bridge Maintenance Decisions: A Systematic Review and Decision Framework",
-   "fecha_pub": "2026-11-09",
-   "fuente": "Zenodo (CERN European Organization for Nuclear Research)",
-   "url": "https://doi.org/10.5281/zenodo.24091285",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "digital twin + predictive maintenance"
-   ],
-   "detectado": "2026-11-16"
-  },
-  {
-   "id": "10.1201/9781042029907-106",
-   "titulo": "AI-Driven Predictive Maintenance in Industrial Internet of Things",
-   "fecha_pub": "2026-11-09",
-   "fuente": "CRC Press eBooks",
-   "url": "https://doi.org/10.1201/9781042029907-106",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "digital twin + predictive maintenance",
-    "digital twin + machine learning + predictive maintenance"
-   ],
-   "detectado": "2026-11-16"
-  },
-  {
-   "id": "10.1016/j.ymssp.2026.115198",
-   "titulo": "Milling tool wear monitoring based on real time identification of edge force coefficients via physics-guided machine learning",
-   "fecha_pub": "2026-11-09",
-   "fuente": "Mechanical Systems and Signal Processing",
-   "url": "https://doi.org/10.1016/j.ymssp.2026.115198",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "digital twin + predictive maintenance",
-    "digital twin + machine learning + predictive maintenance"
-   ],
-   "detectado": "2026-11-16"
-  },
-  {
-   "id": "10.3390/ai7110464",
-   "titulo": "From Benchmark Accuracy to Airworthiness-Compatible Maintenance Decision Support: AI-Enabled Aircraft Predictive Maintenance—A Critical Evidence Synthesis and Evidence-Maturity Framework",
-   "fecha_pub": "2026-11-09",
-   "fuente": "AI",
-   "url": "https://doi.org/10.3390/ai7110464",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "digital twin + predictive maintenance"
-   ],
-   "detectado": "2026-11-16"
-  },
-  {
-   "id": "10.1201/9781042029907-3",
-   "titulo": "Wind Farm Performance Monitoring Via Hybrid Time-Series Forecasting and Residual-Based Anomaly Detection",
-   "fecha_pub": "2026-11-09",
-   "fuente": "CRC Press eBooks",
-   "url": "https://doi.org/10.1201/9781042029907-3",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "machine learning + predictive maintenance"
-   ],
-   "detectado": "2026-11-16"
-  },
-  {
-   "id": "10.5281/zenodo.24057100",
-   "titulo": "TEORÍA GENERAL DE LOS SISTEMAS DE PRODUCCIÓN ENERGÉTICA TERAVÁTICA (TGSMET)",
-   "fecha_pub": "2026-11-08",
-   "fuente": "Zenodo (CERN European Organization for Nuclear Research)",
-   "url": "https://doi.org/10.5281/zenodo.24057100",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "digital twin + predictive maintenance"
-   ],
-   "detectado": "2026-11-16"
-  },
-  {
-   "id": "10.1016/j.fraope.2026.100806",
-   "titulo": "Adaptive digital twins for cyber-physical systems using hierarchical reinforcement learning and blockchain",
-   "fecha_pub": "2026-11-07",
-   "fuente": "Franklin Open",
-   "url": "https://doi.org/10.1016/j.fraope.2026.100806",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "digital twin + predictive maintenance"
-   ],
-   "detectado": "2026-11-16"
-  },
-  {
-   "id": "10.18686/cest842",
-   "titulo": "A lightweight digital twin for energy optimization and predictive maintenance in urban rail networks using AI, IoT, and blockchain",
-   "fecha_pub": "2026-11-05",
-   "fuente": "Clean Energy Science and Technology",
-   "url": "https://doi.org/10.18686/cest842",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "digital twin + machine learning + predictive maintenance"
-   ],
-   "detectado": "2026-11-16"
-  },
-  {
-   "id": "10.55041/ijsrem68866",
-   "titulo": "AI-Driven Digital Twin for Smart Manufacturing: A Dataset-Driven Predictive Maintenance Framework Using a Sample EV Car Model",
-   "fecha_pub": "2026-11-01",
-   "fuente": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
-   "url": "https://doi.org/10.55041/ijsrem68866",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "digital twin + machine learning + predictive maintenance"
-   ],
-   "detectado": "2026-11-16"
-  },
-  {
-   "id": "10.6008/cbpc2318-3055.2026.001.0009",
-   "titulo": "Artificial Intelligence for sustainable construction: applications, benefits, challenges, and future directions",
-   "fecha_pub": "2026-10-05",
-   "fuente": "Engineering Sciences",
-   "url": "https://doi.org/10.6008/cbpc2318-3055.2026.001.0009",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "digital twin + machine learning + predictive maintenance"
-   ],
-   "detectado": "2026-11-16"
-  },
-  {
-   "id": "10.30892/gtg.68414-1895",
-   "titulo": "STRATEGIC SPATIAL PLANNING FOR ENHANCING THE ECONOMIC SUSTAINABILITY OF THE TOURISM SECTOR IN GOA, INDIA",
-   "fecha_pub": "2026-12-31",
-   "fuente": "Geo Journal of Tourism and Geosites",
-   "url": "https://doi.org/10.30892/gtg.68414-1895",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.66348/spider.books.v1.010.26",
-   "titulo": "Introduction to Machine Learning Using Python",
-   "fecha_pub": "2026-12-31",
-   "fuente": null,
-   "url": "https://doi.org/10.66348/spider.books.v1.010.26",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.69996/fmep.2026047",
-   "titulo": "Predicting Consumer Sentiment Through Natural Language Processing for Strategic Marketing Decisions",
-   "fecha_pub": "2026-12-31",
-   "fuente": "Journals Fringe Multi-Engineering Proceedings",
-   "url": "https://doi.org/10.69996/fmep.2026047",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.69996/fmep.2026045",
-   "titulo": "Machine Learning-Based Customer Segmentation for Sustainable Marketing Strategies",
-   "fecha_pub": "2026-12-31",
-   "fuente": "Journals Fringe Multi-Engineering Proceedings",
-   "url": "https://doi.org/10.69996/fmep.2026045",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.64820/aepjeer.32.27.35.122026",
-   "titulo": "Detecting Cascading Failures in Microservice Telemetry: A Benchmark for Early-Warning Anomaly Detection",
-   "fecha_pub": "2026-12-31",
-   "fuente": "Journal of Electrical and Electronics Research",
-   "url": "https://doi.org/10.64820/aepjeer.32.27.35.122026",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.66348/spider.books.v1.002.26",
-   "titulo": "Applied Statistics and Machine Learning for Social Science Research",
-   "fecha_pub": "2026-12-31",
-   "fuente": null,
-   "url": "https://doi.org/10.66348/spider.books.v1.002.26",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.71465/csb228",
-   "titulo": "Evaluating Software Quality Through Automated Testing and Predictive Defect Detection Using Machine Learning",
-   "fecha_pub": "2026-12-31",
-   "fuente": "Computer Science Bulletin",
-   "url": "https://doi.org/10.71465/csb228",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.71465/csb225",
-   "titulo": "Explainable Artificial Intelligence for Improving Transparency and Reliability in Automated Decision-Making Systems",
-   "fecha_pub": "2026-12-31",
-   "fuente": "Computer Science Bulletin",
-   "url": "https://doi.org/10.71465/csb225",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.46328/ijoftes.9586",
-   "titulo": "Teaching Data Cleaning in Machine Learning: A Misconception-Driven Pedagogical Framework for Explainable and Ethical Data Preprocessing",
-   "fecha_pub": "2026-12-31",
-   "fuente": "International Journal of Technology in Education Science",
-   "url": "https://doi.org/10.46328/ijoftes.9586",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.64820/aepjeer.32.16.20.122026",
-   "titulo": "Machine Learning for Intrusion Detection and Prevention Systems: A Review of Approaches and Challenges",
-   "fecha_pub": "2026-12-31",
-   "fuente": "Journal of Electrical and Electronics Research",
-   "url": "https://doi.org/10.64820/aepjeer.32.16.20.122026",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.71086/iajss/v13i4/iajss1328",
-   "titulo": "Social Media Intelligence and Public Opinion Analysis in the Digital Society",
-   "fecha_pub": "2026-12-31",
-   "fuente": "International Academic Journal of Social Sciences",
-   "url": "https://doi.org/10.71086/iajss/v13i4/iajss1328",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.24057/2071-9388-2025-3980",
-   "titulo": "Comparative Analysis Of Machine Learning Algorithms For Land Use And Land Cover Mapping: Case Study Of Berrechid-Settat Region, Morocco",
-   "fecha_pub": "2026-12-30",
-   "fuente": "Geography, Environment, Sustainability",
-   "url": "https://doi.org/10.24057/2071-9388-2025-3980",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.71086/iajobhrm/v13i4/iajobhrm1320",
-   "titulo": "Automated Performance Evaluation and Due Process in Disciplinary Procedures",
-   "fecha_pub": "2026-12-30",
-   "fuente": "International Academic Journal of Organizational Behavior and Human Resource Management",
-   "url": "https://doi.org/10.71086/iajobhrm/v13i4/iajobhrm1320",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.69635/mssl.2026.2.4.68",
-   "titulo": "THE USE OF ARTIFICIAL INTELLIGENCE IN FORENSIC SCIENCE: CHALLENGES AND PROSPECTS",
-   "fecha_pub": "2026-12-30",
-   "fuente": "Metaverse Science, Society and Law",
-   "url": "https://doi.org/10.69635/mssl.2026.2.4.68",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.21590/ijtmh.11.04.26",
-   "titulo": "Optimizing Resource Allocation in Cloud Computing Environments using Reinforcement Learning",
-   "fecha_pub": "2026-12-25",
-   "fuente": "International Journal of Technology, Management and Humanities",
-   "url": "https://doi.org/10.21590/ijtmh.11.04.26",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.21279/1454-864x-26-i1-010",
-   "titulo": "Forecasting of Stock Market Trends Using LSTM Neural Networks",
-   "fecha_pub": "2026-12-15",
-   "fuente": "Scientif Bulletin of Naval Academy",
-   "url": "https://doi.org/10.21279/1454-864x-26-i1-010",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.17013/wjis.v3i4.74",
-   "titulo": "Imputation Sensitivity and Robustness of Student Clustering in Higher Education Data",
-   "fecha_pub": "2026-12-15",
-   "fuente": "World Journal of Information Systems",
-   "url": "https://doi.org/10.17013/wjis.v3i4.74",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.21279/1454-864x-26-i1-007",
-   "titulo": "AI-Enabled Autonomous Area-Keeping for Underwater Vehicles",
-   "fecha_pub": "2026-12-15",
-   "fuente": "Scientif Bulletin of Naval Academy",
-   "url": "https://doi.org/10.21279/1454-864x-26-i1-007",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.1109/lpt.2026.3745476",
-   "titulo": "Multiphase Flow Regime Identification in Pipelines Using FBG Dynamic Strain and Machine Learning",
-   "fecha_pub": "2026-12-15",
-   "fuente": "IEEE Photonics Technology Letters",
-   "url": "https://doi.org/10.1109/LPT.2026.3745476",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.5281/zenodo.23894546",
-   "titulo": "Structural Health Monitoring of Bridges: From Classical System Identification to Modern Machine Learning Approaches",
-   "fecha_pub": "2026-12-12",
-   "fuente": "Zenodo (CERN European Organization for Nuclear Research)",
-   "url": "https://doi.org/10.5281/zenodo.23894546",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.47363/jesmr/2025(6)315",
-   "titulo": "Financial Time Series: Adaptive Forecasting Frameworks",
-   "fecha_pub": "2026-12-09",
-   "fuente": "Journal of Economics &amp; Management Research",
-   "url": "https://doi.org/10.47363/jesmr/2025(6)315",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.1145/3843179.3858052",
-   "titulo": "Before Learning from Cellular Traces: Auditing Throughput Semantics and Measurement Timing in a Public 5G/LTE Dataset",
-   "fecha_pub": "2026-12-06",
-   "fuente": "Proceedings of the ACM CoNEXT 2026 Student Workshop",
-   "url": "https://doi.org/10.1145/3843179.3858052",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.54878/9bv6m266",
-   "titulo": "Artificial Intelligence in Next-Generation Firewalls for Discriminating Cyber Attacks from Legitimate Service Traffic Surges",
-   "fecha_pub": "2026-12-05",
-   "fuente": "International Journal of Information &amp; Digital Security",
-   "url": "https://doi.org/10.54878/9bv6m266",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "https://openalex.org/W7224733541",
-   "titulo": "Simple is better? HPC-enabled neural architecture search for energy demand forecasting",
-   "fecha_pub": "2026-12-04",
-   "fuente": "dCOBISS.SI Digital Repository",
-   "url": "https://openalex.org/W7224733541",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "https://openalex.org/W7213962907",
-   "titulo": "Simulation and prediction of soil water content distribution in terraced fields on Loess Tableland based on machine learning",
-   "fecha_pub": "2026-12-01",
-   "fuente": "DOAJ (DOAJ: Directory of Open Access Journals)",
-   "url": "https://openalex.org/W7213962907",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "https://openalex.org/W7214264792",
-   "titulo": "MACHINE LEARNING-BASED REGRESSION FOR MAGNETIC FIELD PREDICTION FROM ODMR SPECTRAL DATA",
-   "fecha_pub": "2026-12-01",
-   "fuente": "CSUSB ScholarWorks (California State University, San Bernardino)",
-   "url": "https://openalex.org/W7214264792",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "https://openalex.org/W7214511543",
-   "titulo": "Physics-Data-Hybrid Modeling and Control for VTOL Aircraft",
-   "fecha_pub": "2026-12-01",
-   "fuente": "Digital Commons - USU (Utah State University)",
-   "url": "https://openalex.org/W7214511543",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "https://openalex.org/W7217441742",
-   "titulo": "Evaluating the Effect of Human Capital on Startup Scalability Using Random Forest Regression and Variable Importance Analysis",
-   "fecha_pub": "2026-12-01",
-   "fuente": "Future of Work and Digital Management Journal",
-   "url": "https://openalex.org/W7217441742",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "https://openalex.org/W7225284614",
-   "titulo": "Supernova discovery in the machine learning era",
-   "fecha_pub": "2026-12-01",
-   "fuente": "Research Portal (Queen's University Belfast)",
-   "url": "https://openalex.org/W7225284614",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.1016/j.array.2026.101406",
-   "titulo": "Dynamic Digital Twins for trustworthy healthcare: Fusing multimodal EEG and endoscopic data for explainable clinical decision support",
-   "fecha_pub": "2026-12-01",
-   "fuente": "Array",
-   "url": "https://doi.org/10.1016/j.array.2026.101406",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "digital twin"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.1016/j.oceaneng.2026.129039",
-   "titulo": "Digital-twin driven parallel trajectory tracking control of an unmanned surface vehicle with dynamically adaptive prescribed performance",
-   "fecha_pub": "2026-12-01",
-   "fuente": "Ocean Engineering",
-   "url": "https://doi.org/10.1016/j.oceaneng.2026.129039",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "digital twin"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.1109/lra.2026.3745009",
-   "titulo": "3D Gaussian Digital Twins for View-Robust 3D Visuomotor Policy Learning on Articulated Objects",
-   "fecha_pub": "2026-12-01",
-   "fuente": "IEEE Robotics and Automation Letters",
-   "url": "https://doi.org/10.1109/LRA.2026.3745009",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "digital twin"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.1016/j.oceaneng.2026.129186",
-   "titulo": "Digital-twin-oriented structural-response-aware lattice path planning for a boom crane",
-   "fecha_pub": "2026-12-01",
-   "fuente": "Ocean Engineering",
-   "url": "https://doi.org/10.1016/j.oceaneng.2026.129186",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "digital twin"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.1016/j.jmsy.2026.10.002",
-   "titulo": "Characterising the creation of digital twins in manufacturing processes from the functional perspective",
-   "fecha_pub": "2026-12-01",
-   "fuente": "Journal of manufacturing systems",
-   "url": "https://doi.org/10.1016/j.jmsy.2026.10.002",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "digital twin"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.1016/j.matdes.2026.117374",
-   "titulo": "Self-evolving digital twin with federated reinforcement learning for autonomous process–property optimization in polymer nanocomposite manufacturing systems",
-   "fecha_pub": "2026-12-01",
-   "fuente": "Materials &amp; Design",
-   "url": "https://doi.org/10.1016/j.matdes.2026.117374",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "digital twin"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.1016/j.engappai.2026.116502",
-   "titulo": "Mechanics-audited stateful operators for path-dependent finite-element digital twins",
-   "fecha_pub": "2026-12-01",
-   "fuente": "Engineering applications of artificial intelligence",
-   "url": "https://doi.org/10.1016/j.engappai.2026.116502",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "digital twin"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.1016/j.health.2026.100506",
-   "titulo": "A simulation analytics framework for system-level digital twins in hospital operations",
-   "fecha_pub": "2026-12-01",
-   "fuente": "Healthcare Analytics",
-   "url": "https://doi.org/10.1016/j.health.2026.100506",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "digital twin"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.1016/j.jaesx.2026.100228",
-   "titulo": "Machine learning and deep learning for classifying source samples in the sediment source fingerprinting research in Central Asia",
-   "fecha_pub": "2026-12-01",
-   "fuente": "Journal of Asian Earth Sciences: X",
-   "url": "https://doi.org/10.1016/j.jaesx.2026.100228",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.63070/jesc.2026.037",
-   "titulo": "Explainable Machine Learning Framework for Predicting Bond Strength of FRP Bars Embedded in UHPC",
-   "fecha_pub": "2026-12-01",
-   "fuente": "Islamic University Journal of Applied Sciences",
-   "url": "https://doi.org/10.63070/jesc.2026.037",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.1016/j.mlwa.2026.101029",
-   "titulo": "Snoring-based audio analysis for obstructive sleep apnea detection: A scoping review of machine learning models and explainability approaches",
-   "fecha_pub": "2026-12-01",
-   "fuente": "Machine Learning with Applications",
-   "url": "https://doi.org/10.1016/j.mlwa.2026.101029",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.1016/j.compind.2026.104539",
-   "titulo": "Predictive maintenance in agricultural machinery: Activity-aware anomaly detection with language model-generated synthetic faults",
-   "fecha_pub": "2026-12-01",
-   "fuente": "Computers in industry (Print)",
-   "url": "https://doi.org/10.1016/j.compind.2026.104539",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "predictive maintenance"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.33971/ijmrai.2.2.3",
-   "titulo": "Decentralized Federated Learning for Multi-Class Predictive Maintenance in Industrial IoT Systems",
-   "fecha_pub": "2026-12-01",
-   "fuente": "International Journal of Mechatronics, Robotics, and Artificial Intelligence",
-   "url": "https://doi.org/10.33971/ijmrai.2.2.3",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "predictive maintenance"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "https://openalex.org/W7167443195",
-   "titulo": "The RAIL Principles for Neurosymbolic AI: Reasoning, Assurances, Interfacing and Learning",
-   "fecha_pub": "2026-11-30",
-   "fuente": "City Research Online (City University London)",
-   "url": "https://openalex.org/W7167443195",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "https://openalex.org/W7205462034",
-   "titulo": "Integrating Machine Learning Models into Software Engineering Workflows",
-   "fecha_pub": "2026-11-30",
-   "fuente": "SZTE Repository of Dissertations (University of Szeged)",
-   "url": "https://openalex.org/W7205462034",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "machine learning"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "https://openalex.org/W7213963411",
-   "titulo": "Neighborhood-Aware Optimization for Smart Building Predictive Maintenance",
-   "fecha_pub": "2026-11-23",
-   "fuente": "HAL",
-   "url": "https://openalex.org/W7213963411",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "predictive maintenance"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.1109/jiot.2026.3704519",
-   "titulo": "SecDT: A Secure and Decentralized Approach for Industrial Digital Twins Using Blockchain and IPFS",
-   "fecha_pub": "2026-11-15",
-   "fuente": "IEEE Internet of Things Journal",
-   "url": "https://doi.org/10.1109/JIOT.2026.3704519",
-   "plataforma": "Semantic Scholar",
-   "consultas": [
-    "predictive maintenance",
-    "digital twin + predictive maintenance"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.5281/zenodo.23994934",
-   "titulo": "Building an Integrated Framework for Artificial Intelligence-Assisted Predictive Maintenance of Rotating Machinery",
-   "fecha_pub": "2026-11-10",
-   "fuente": "Zenodo (CERN European Organization for Nuclear Research)",
-   "url": "https://doi.org/10.5281/zenodo.23994934",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "predictive maintenance"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.55670/fpll.futech.5.4.29",
-   "titulo": "PoET²S: Folding a digital twin into validator selection for blockchain consensus in peer-to-peer energy trading",
-   "fecha_pub": "2026-11-08",
-   "fuente": "Future Technology",
-   "url": "https://doi.org/10.55670/fpll.futech.5.4.29",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "digital twin"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.1016/j.ymssp.2026.115151",
-   "titulo": "Probabilistic digital twin for misspecified structural dynamical systems via latent force modeling and Bayesian Neural Networks",
-   "fecha_pub": "2026-11-07",
-   "fuente": "Mechanical Systems and Signal Processing",
-   "url": "https://doi.org/10.1016/j.ymssp.2026.115151",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "digital twin"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.5281/zenodo.24021804",
-   "titulo": "TITAN OLYMPUS III: The Living Machine — Inverse Compiler, Immune System, Operator Symbiosis, and Thermal Contract of the Geometrodynamic Computing Core",
-   "fecha_pub": "2026-11-07",
-   "fuente": "Zenodo (CERN European Organization for Nuclear Research)",
-   "url": "https://doi.org/10.5281/zenodo.24021804",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "digital twin"
-   ],
-   "detectado": "2026-11-09"
-  },
-  {
-   "id": "10.5281/zenodo.24024879",
-   "titulo": "Developing a digital twin of MagAO-X for telemetry-based post-processing of high contrast imaging data",
-   "fecha_pub": "2026-11-07",
-   "fuente": "Zenodo (CERN European Organization for Nuclear Research)",
-   "url": "https://doi.org/10.5281/zenodo.24024879",
-   "plataforma": "OpenAlex",
-   "consultas": [
-    "digital twin"
-   ],
-   "detectado": "2026-11-09"
   }
  ],
  "errores": [
   "IEEE Xplore omitido: falta IEEE_API_KEY",
-  "Semantic Scholar · digital twin · conteos: https://api.semanticscholar.org/graph/v1/paper/search/bulk devolvió 429 tras 5 intentos"
+  "Semantic Scholar · digital twin · conteos: https://api.semanticscholar.org/graph/v1/paper/search/bulk devolvió 429 tras 5 intentos",
+  "Semantic Scholar · machine learning · conteos: https://api.semanticscholar.org/graph/v1/paper/search/bulk devolvió 429 tras 5 intentos",
+  "Semantic Scholar · predictive maintenance · conteos: https://api.semanticscholar.org/graph/v1/paper/search/bulk devolvió 429 tras 5 intentos",
+  "Semantic Scholar · digital twin + machine learning · conteos: https://api.semanticscholar.org/graph/v1/paper/search/bulk devolvió 429 tras 5 intentos",
+  "Semantic Scholar · digital twin + predictive maintenance · conteos: https://api.semanticscholar.org/graph/v1/paper/search/bulk devolvió 429 tras 5 intentos",
+  "Semantic Scholar · machine learning + predictive maintenance · conteos: https://api.semanticscholar.org/graph/v1/paper/search/bulk devolvió 429 tras 5 intentos",
+  "Semantic Scholar · digital twin + machine learning + predictive maintenance · conteos: https://api.semanticscholar.org/graph/v1/paper/search/bulk devolvió 429 tras 5 intentos"
  ]
 }
